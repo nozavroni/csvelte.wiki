@@ -4,4 +4,4 @@ For now, this is just a place for me to throw relevant information, resources, e
 
 ## Resources
 
-https://dzone.com/articles/selecting-an-open-source-license-for-your-project
+* https://dzone.com/articles/selecting-an-open-source-license-for-your-project
