@@ -12,6 +12,8 @@ I have decided to use Travis-CI for my continuous integration service. Mainly be
  * Generate zip file containing library bundle (including dependencies)
  * Generate zip file containing library bundle (excluding dependencies)
  * Do the same thing for other common types of compression formats
+ * Change @version docblocks in files
+ * Add @since docblocks to new files?
  * Create patch release git tag
 
 ### Minor Release
