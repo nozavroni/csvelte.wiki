@@ -1,3 +1,5 @@
+Note: This is a work in progress. This is my first crack and doing open source _well_. There will definitely be some trial and error involved so don't laugh too hard at me when you read this and I'm wayyy off. ;)
+
 # How do we use Git on this project? 
 
 Before I get into details, read "[Comparing Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)", a document describing the most common workflows for distributed version control systems such as git.
