@@ -30,6 +30,8 @@ This is used by Carbon for coding style fixes. I went ahead and signed up for a 
 
 ### [Appveyor](https://ci.appveyor.com/)
 
+Continuous integration for Windows
+
  * https://ci.appveyor.com/project/mikey179/vfsstream
 
 ### [Cachet](https://cachethq.io/)
