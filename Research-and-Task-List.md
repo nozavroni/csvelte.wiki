@@ -4,6 +4,12 @@ This is just somewhere that I can drop links to various services I want to check
 
 As I look through various other PHP (and other languages) libraries, I have found a whole bunch of really great SaaS applications for continuous integration, code coverage, code quality, coding style fixes, etc. This is just a list I've compiled. As I research each of them I will add a paragraph or two about each one of them, outlining what I found out about them.
 
+### [Travis CI](https://travis-ci.org/)
+
+I'm already using this but I want to add notes and inspiration from other libraries here. So far I've looked at Mockery and Carbon for inspiration on build process.
+
+https://travis-ci.org/briannesbitt/Carbon/jobs/152340225
+
 ### [codecov.io](https://codecov.io/) 
 
 (used by Carbon for test coverage)
