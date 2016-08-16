@@ -17,6 +17,8 @@ I'm already using this but I want to add notes and inspiration from other librar
 I'm already using this for code coverage but I want to add notes and stuff here. 
 
  * https://coveralls.io/github/nozavroni/csvelte
+ * https://coveralls.io/github/mikey179/vfsStream
+ * https://coveralls.io/github/padraic/mockery
 
 ### [codecov.io](https://codecov.io/) 
 
