@@ -12,7 +12,7 @@ I'm already using this but I want to add notes and inspiration from other librar
 * https://travis-ci.org/mikey179/vfsStream
 * https://travis-ci.org/padraic/mockery
 
-[Coveralls](https://coveralls.io/)
+### [Coveralls](https://coveralls.io/)
 
 I'm already using this for code coverage but I want to add notes and stuff here. 
 
