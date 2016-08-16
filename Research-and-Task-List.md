@@ -28,6 +28,10 @@ I'm already using this for code coverage but I want to add notes and stuff here.
 
 This is used by Carbon for coding style fixes. I went ahead and signed up for a free open source account. I ran the style fixer against my master branch and created a [pull request](https://github.com/nozavroni/csvelte/pull/82) with the changes they suggested. The only issue I have with it is that I don't exactly agree with every change they made. There is a way to [configure the CS fixer](https://styleci.readme.io/docs/configuration) but I don't have time to fiddle with it right now. Come back to it later. 
 
+### [Appveyor](https://ci.appveyor.com/)
+
+ * https://ci.appveyor.com/project/mikey179/vfsstream
+
 ### [Cachet](https://cachethq.io/)
 
 Status service for PHP. Reports uptime and stuff. Haven't looked into it that thoroughly because it doesn't apply directly to CSVelte.
