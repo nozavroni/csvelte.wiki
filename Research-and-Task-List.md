@@ -37,3 +37,7 @@ Continuous integration for Windows
 ### [Cachet](https://cachethq.io/)
 
 Status service for PHP. Reports uptime and stuff. Haven't looked into it that thoroughly because it doesn't apply directly to CSVelte.
+
+### Miscellaneous 
+
+ * [Electron Framework](https://github.com/electron/electron/releases/tag/v1.3.3) This isn't related to CSVelte whatsoever. Not even indirectly. It's just something I **really** want to find the time to play around with...
