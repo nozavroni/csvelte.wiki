@@ -8,7 +8,15 @@ As I look through various other PHP (and other languages) libraries, I have foun
 
 I'm already using this but I want to add notes and inspiration from other libraries here. So far I've looked at Mockery and Carbon for inspiration on build process.
 
-https://travis-ci.org/briannesbitt/Carbon/jobs/152340225
+* https://travis-ci.org/briannesbitt/Carbon/jobs/152340225
+* https://travis-ci.org/mikey179/vfsStream
+* https://travis-ci.org/padraic/mockery
+
+[Coveralls](https://coveralls.io/)
+
+I'm already using this for code coverage but I want to add notes and stuff here. 
+
+ * https://coveralls.io/github/nozavroni/csvelte
 
 ### [codecov.io](https://codecov.io/) 
 
