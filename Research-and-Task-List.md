@@ -1,5 +1,7 @@
 This is just somewhere that I can drop links to various services I want to check out and concepts/technologies I want to research. Although the scope of CSVelte itself is relatively small, I have several ideas for projects *related* to CSVelte that are much larger, so if there is stuff on here that seems unrelated to CSV, that is why.
 
+This is the best list of PHP stuff ever compiled: https://github.com/ziadoz/awesome-php
+
 ## Services 
 
 As I look through various other PHP (and other languages) libraries, I have found a whole bunch of really great SaaS applications for continuous integration, code coverage, code quality, coding style fixes, etc. This is just a list I've compiled. As I research each of them I will add a paragraph or two about each one of them, outlining what I found out about them.
