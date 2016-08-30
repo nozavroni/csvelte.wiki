@@ -38,7 +38,10 @@ Continuous integration for Windows
 
 Status service for PHP. Reports uptime and stuff. Haven't looked into it that thoroughly because it doesn't apply directly to CSVelte.
 
-https://www.pagerduty.com/
+### Haven't gotten to these yet
+
+* https://jenkins.io
+* https://www.pagerduty.com/
 
 ### Miscellaneous 
 
