@@ -46,3 +46,5 @@ Status service for PHP. Reports uptime and stuff. Haven't looked into it that th
 ### Miscellaneous 
 
  * [Electron Framework](https://github.com/electron/electron/releases/tag/v1.3.3) This isn't related to CSVelte whatsoever. Not even indirectly. It's just something I **really** want to find the time to play around with...
+     * https://github.com/electron/electron-quick-start
+ * http://docs.python-tablib.org/en/latest/
