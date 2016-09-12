@@ -26,10 +26,11 @@ v0.3 will focus almost entirely on the separation of all tabular data functional
 
 ## v0.4
 
-**``CSVelte\Schema`` namespace**
+**``IO\Stream`` overhaul**
 
 ## v0.5
 
+**``CSVelte\Schema`` namespace**
 
 ## v0.6
 
