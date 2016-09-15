@@ -51,6 +51,23 @@ Status service for PHP. Reports uptime and stuff. Haven't looked into it that th
 * https://jenkins.io
 * https://www.pagerduty.com/
 
+### Export to Excel 
+
+* [PHPExcel](https://github.com/PHPOffice/PHPExcel)
+* [php-export-data](https://github.com/elidickinson/php-export-data)
+
+### Visualization 
+
+* [pChart](http://www.pchart.net/)
+* [Hoa Graph](https://hoa-project.net/En/Literature/Hack/Graph.html) 
+* [jpGraph](http://jpgraph.net/)
+* [Gantti](http://bastianallgeier.com/gantti/)
+* [PHPChart](http://phpchart.com/)
+* [Google Charts](https://developers.google.com/chart/interactive/docs/php_example)
+* [PHPGraphLib](http://www.ebrueggeman.com/phpgraphlib) 
+* [ChartLogix](http://www.binpress.com/app/chartlogix-php-graphs/1265) - not free
+* [List of data visualization libraries](https://codegeekz.com/30-best-tools-for-data-visualization/) 
+
 ### Miscellaneous 
 
  * [Electron Framework](https://github.com/electron/electron/releases/tag/v1.3.3) This isn't related to CSVelte whatsoever. Not even indirectly. It's just something I **really** want to find the time to play around with...
